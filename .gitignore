@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+slides/onizleme/
+notlar/
+odev.pdf
+.flake8cache
+report/overleaf_paket.zip
+slides/
+report/
+outputs/
